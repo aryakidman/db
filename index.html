@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi Diabetes Melitus - Promosi Kesehatan Rumah Sakit (PKRS)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter untuk keterbacaan tinggi -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Atkinson Hyperlegible', 'sans-serif'],
+                        heading: ['Bricolage Grotesque', 'sans-serif'],
+                    },
+                    colors: {
+                        hospital: {50: 'hsl(var(--h) 75% 96%)',100: 'hsl(var(--h) 75% 92%)',200: 'hsl(var(--h) 75% 84%)',500: 'hsl(var(--h) 75% 45%)',600: 'hsl(var(--h) 75% 38%)',700: 'hsl(var(--h) 75% 32%)',800: 'hsl(var(--h) 75% 25%)',900: 'hsl(var(--h) 75% 19%)',950: 'hsl(var(--h) 75% 12%)'},
+                        trust: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Pengaturan Aksesibilitas Ukuran Font Dinamis untuk Lansia & Layar TV */
+        html {
+            font-size: 16px;
+            transition: font-size 0.25s ease;
+        }
+        html.font-large {
+            font-size: 19px;
+        }
+        html.font-xlarge {
+            font-size: 22px;
+        }
+
+        /* Animasi Halus & Utilitas Tambahan */
+        .tab-active {
+            background-color: hsl(var(--h) 75% 32%);color:#fff;border-color: hsl(var(--h) 75% 32%);
+        }
+
+        /* Animasi Piring Model T */
+        .plate-segment {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+        }
+        .plate-segment:hover {
+            transform: scale(1.02);
+            filter: brightness(1.05);
+        }
+
+        /* Mode Presentasi TV Ruang Tunggu */
+        body.tv-mode header nav.desktop-links {
+            display: none;
+        }
+        body.tv-mode section {
+            padding-top: 4rem;
+            padding-bottom: 4rem;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: hsl(var(--h) 75% 38%);
+            border-radius: 9999px;
+        }
+    </style>
+<style>
+:root{--h:190}[hidden]{display:none!important}
+body{background:hsl(var(--h) 60% 97%);transition:background .4s}
+body.is-cover{background:hsl(200 45% 9%)}
+body>header{display:none}
+main{padding-bottom:7rem}
+main>section,#cover{animation:in .3s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.cover{color:#fff;min-height:80vh}
+.cv-k{font-size:.95rem;color:hsl(190 60% 75%);margin-bottom:1rem}
+.cv-t{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(2.4rem,8vw,6rem);line-height:.98;letter-spacing:-.03em;max-width:14ch}
+.cv-p{max-width:46ch;margin-top:1.5rem;font-size:1.15rem;line-height:1.6;color:hsl(200 20% 82%)}
+.lcd{display:inline-flex;align-items:baseline;gap:.6rem;margin-top:1.5rem;padding:.6rem 1rem;border-radius:.75rem;background:#06140f;border:2px solid #1c3a30;color:#7CFFB2;font-family:'Share Tech Mono',monospace}
+.lcd b{font-size:2.6rem;font-weight:400}.lcd span{font-size:1rem;opacity:.7}
+@media(min-width:1024px){.lcd{position:absolute;right:3rem;top:5rem;transform:scale(1.8);transform-origin:top right}}
+.cover .max-w-7xl{position:relative}
+.cta{display:inline-flex;align-items:center;gap:.5rem;background:var(--k);color:#fff;font-weight:700;font-size:1.05rem;padding:1rem 1.4rem;border-radius:1rem;box-shadow:0 6px 18px rgb(0 0 0/.3)}
+.tile{text-align:left;padding:1rem;border-radius:1.1rem;background:hsl(var(--t) 40% 16%);border:2px solid hsl(var(--t) 70% 40%);color:#fff;transition:transform .15s,background .15s}
+.tile:hover{transform:translateY(-3px);background:hsl(var(--t) 55% 24%)}
+.tile i{color:hsl(var(--t) 90% 70%)}.tile b{display:block;font-family:'Bricolage Grotesque';font-size:1.05rem;margin-top:.4rem}
+.tile small{color:hsl(var(--t) 40% 78%)}
+#stepper{position:sticky;top:52px;z-index:40;background:#fff;border-bottom:1px solid #e2e8f0;box-shadow:0 2px 8px rgb(0 0 0/.06)}
+#stepper .row{display:flex;gap:.4rem;overflow-x:auto;padding:.55rem 1rem;max-width:80rem;margin:auto}
+.step{display:flex;align-items:center;gap:.45rem;padding:.25rem .6rem .25rem .25rem;border-radius:999px;font-weight:700;font-size:.85rem;color:#475569;white-space:nowrap}
+.step .dot{width:1.9rem;height:1.9rem;border-radius:50%;display:grid;place-items:center;background:var(--sl);color:var(--sc);border:2px solid var(--sc)}
+.step.seen .dot,.step.on .dot{background:var(--sc);color:#fff}
+.step.on{background:var(--sl);color:#0f172a}
+.step .lbl{display:none}.step.on .lbl{display:inline}
+@media(min-width:1024px){.step .lbl{display:inline}#stepper .row{justify-content:center}}
+#prog{height:4px;transition:width .4s,background .4s}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;border-top:1px solid #e2e8f0;box-shadow:0 -4px 16px rgb(0 0 0/.08);padding:.7rem 1rem}
+#bar .in{max-width:80rem;margin:auto;display:flex;gap:.75rem;justify-content:space-between}
+.nb{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.2rem;border-radius:1rem;font-weight:700;border:2px solid var(--k);color:var(--k);background:#fff}
+.nb.fill{background:var(--k);color:#fff;flex:1;justify-content:center;max-width:26rem}
+#fab{position:fixed;right:1rem;bottom:5.5rem;z-index:44;display:flex;align-items:center;gap:.5rem;background:hsl(188 90% 32%);color:#fff;font-weight:700;padding:.8rem 1.1rem;border-radius:999px;box-shadow:0 6px 18px rgb(0 0 0/.35);animation:pulse 2.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px hsl(188 90% 45%/.25)}}
+#cek-gula>div{box-shadow:0 0 0 6px hsl(188 80% 80%),0 20px 40px rgb(0 0 0/.25)}
+#glucose-input{background:#06140f!important;color:#7CFFB2!important;font-family:'Share Tech Mono',monospace!important;font-weight:400!important;font-size:2.6rem!important;border-color:#1c3a30!important}
+.gauge{margin-top:1rem}.gauge .tr{position:relative;height:14px;border-radius:9px}
+.gauge .mk{position:absolute;top:-8px;width:0;height:0;border:8px solid transparent;border-top:12px solid #0f172a;transform:translateX(-8px);transition:left .4s}
+.gauge .lb{display:flex;justify-content:space-between;font-size:.7rem;margin-top:.3rem;color:#475569}
+#done{position:fixed;inset:0;z-index:60;background:rgb(0 0 0/.7);display:none;place-items:center;padding:1rem}
+#done.on{display:grid}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-hospital-200 selection:text-hospital-900">
+
+    <!-- Top Accessibility & PKRS Utility Bar -->
+    <div class="bg-hospital-900 text-white py-2.5 px-4 sticky top-0 z-50 shadow-md border-b border-hospital-700">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <!-- Identitas PKRS -->
+            <div class="flex items-center gap-2.5">
+                <span class="bg-white text-hospital-800 p-1.5 rounded-lg shadow-sm">
+                    <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+                </span>
+                <div>
+                    <span class="font-heading font-bold text-sm sm:text-base tracking-wide block leading-tight">UNIT PKRS RUMAH SAKIT</span>
+                    <span class="text-xs text-hospital-200 hidden sm:inline">Promosi Kesehatan & Edukasi Pasien</span>
+                </div>
+            </div>
+
+            <!-- Kontrol Aksesibilitas (Ukuran Huruf & Mode Presentasi TV) -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <div class="flex items-center bg-hospital-800 rounded-xl p-1 border border-hospital-600" role="group" aria-label="Pengaturan Ukuran Teks">
+                    <span class="text-xs text-hospital-200 px-2 hidden md:inline font-medium">Ukuran Huruf:</span>
+                    <button onclick="setFontSize('normal')" id="btn-font-normal" class="px-2.5 py-1 rounded-lg text-xs sm:text-sm font-bold bg-white text-hospital-900 transition" title="Ukuran Huruf Normal">
+                        A
+                    </button>
+                    <button onclick="setFontSize('large')" id="btn-font-large" class="px-2.5 py-1 rounded-lg text-xs sm:text-sm font-bold text-white hover:bg-hospital-700 transition" title="Ukuran Huruf Besar (Ramah Lansia)">
+                        A+
+                    </button>
+                    <button onclick="setFontSize('xlarge')" id="btn-font-xlarge" class="px-2.5 py-1 rounded-lg text-xs sm:text-sm font-bold text-white hover:bg-hospital-700 transition" title="Ukuran Huruf Sangat Besar">
+                        A++
+                    </button>
+                </div>
+
+                <button onclick="toggleTVMode()" id="btn-tv-mode" class="flex items-center gap-1.5 bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm px-3 py-1.5 rounded-xl shadow transition">
+                    <i data-lucide="monitor" class="w-4 h-4"></i>
+                    <span id="tv-mode-text">Mode TV</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigasi Cepat Seksi -->
+    <header class="bg-white/95 backdrop-blur border-b border-slate-200 sticky top-[52px] sm:top-[56px] z-40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 py-2.5 overflow-x-auto">
+            <nav class="desktop-links flex items-center justify-start md:justify-center gap-2 min-w-max">
+                <a href="#pengertian" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-hospital-50 hover:text-hospital-700 transition">1. Pengertian & Jenis</a>
+                <a href="#gejala" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-hospital-50 hover:text-hospital-700 transition">2. Gejala 3P</a>
+                <a href="#cek-gula" class="px-3.5 py-2 rounded-xl text-sm font-semibold bg-hospital-50 text-hospital-800 border border-hospital-200 hover:bg-hospital-100 transition">3. Cek Gula & Risiko</a>
+                <a href="#piring-t" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-hospital-50 hover:text-hospital-700 transition">4. Piring Model T</a>
+                <a href="#lima-pilar" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-hospital-50 hover:text-hospital-700 transition">5. 5 Pilar</a>
+                <a href="#mitos-fakta" class="px-3.5 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-hospital-50 hover:text-hospital-700 transition">6. Mitos vs Fakta</a>
+                <a href="#tanda-bahaya" class="px-3.5 py-2 rounded-xl text-sm font-bold text-red-700 bg-red-50 hover:bg-red-100 transition">7. Tanda Bahaya</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="cover" class="cover">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
+    <p class="cv-k">Modul edukasi pasien dan keluarga · Diabetes Melitus</p>
+    <h1 class="cv-t">Angka di glukometer bukan vonis.<br>Itu petunjuk.</h1>
+    <div class="lcd" aria-hidden="true"><b id="lcd-num">112</b><span>mg/dL</span></div>
+    <p class="cv-p">Tujuh bab singkat, sekitar 15 menit. Pilih bab dari peta di bawah, atau mulai dari awal dan ikuti tombol berwarna di bagian bawah layar.</p>
+    <div class="flex flex-wrap gap-3 mt-6">
+      <button data-go="1" class="cta" style="--k:hsl(215 80% 52%)"><i data-lucide="play" class="w-5 h-5"></i>Mulai Bab 1: Kenali Diabetes</button>
+      <button data-go="3" class="cta" style="--k:hsl(188 90% 38%)"><i data-lucide="gauge" class="w-5 h-5"></i>Langsung cek gula darah</button>
+    </div>
+    <div id="map" class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-10"></div>
+  </div>
+</section>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-20">
+
+        <!-- 2. APA ITU DIABETES MELITUS & JENISNYA -->
+        <section id="pengertian" class="scroll-mt-32">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-hospital-700 font-bold tracking-wider uppercase text-sm bg-hospital-100 px-3.5 py-1.5 rounded-full">Bagian 1 • Dasar Pemahaman</span>
+                <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 mt-3">Apa Itu Diabetes Melitus?</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg leading-relaxed">
+                    <strong>Diabetes Melitus (Kencing Manis)</strong> adalah penyakit menahun (kronis) ketika kadar gula (glukosa) di dalam darah terlalu tinggi karena tubuh kekurangan hormon <strong>insulin</strong> atau insulin tidak dapat bekerja secara efektif.
+                </p>
+            </div>
+
+            <!-- Analogi Kunci & Pintu yang Mudah Dipahami Pasien -->
+            <div class="bg-trust-50 border-2 border-trust-200 rounded-3xl p-6 sm:p-8 mb-10 flex flex-col md:flex-row items-center gap-6">
+                <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-trust-600 text-white flex items-center justify-center shrink-0 shadow-md">
+                    <i data-lucide="key-round" class="w-10 h-10"></i>
+                </div>
+                <div>
+                    <h3 class="font-heading font-bold text-xl text-trust-900 mb-1">Perumpamaan Mudah: Insulin adalah "Kunci Sel"</h3>
+                    <p class="text-slate-700 leading-relaxed">
+                        Makanan yang kita makan diubah menjadi gula darah sebagai sumber tenaga. Agar gula darah bisa masuk ke dalam sel tubuh untuk menjadi tenaga, dibutuhkan <strong>Insulin sebagai "kuncinya"</strong>. Pada diabetes, kuncinya rusak atau jumlahnya kurang, sehingga gula menumpuk di dalam darah!
+                    </p>
+                </div>
+            </div>
+
+            <!-- Kartu Interaktif Jenis Diabetes -->
+            <h3 class="font-heading font-bold text-xl sm:text-2xl text-slate-900 mb-5 text-center">Pilih Jenis Diabetes untuk Melihat Detail & Faktor Risiko:</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- DM Tipe 1 -->
+                <div onclick="selectDMType('tipe1')" id="card-tipe1" class="cursor-pointer bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-hospital-500 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-blue-800">Autoimun</span>
+                        <i data-lucide="baby" class="w-7 h-7 text-blue-600"></i>
+                    </div>
+                    <h4 class="font-heading font-bold text-xl text-slate-900 mb-2">Diabetes Tipe 1</h4>
+                    <p class="text-slate-600 text-sm mb-4">Pankreas sama sekali tidak mampu memproduksi insulin akibat reaksi autoimun. Umumnya terdiagnosis sejak anak-anak atau remaja.</p>
+                    <div class="pt-3 border-t border-slate-100 text-sm font-semibold text-blue-700 flex items-center justify-between">
+                        <span>Wajib terapi insulin seumur hidup</span>
+                        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                    </div>
+                </div>
+
+                <!-- DM Tipe 2 (Paling Umum - Default Active) -->
+                <div onclick="selectDMType('tipe2')" id="card-tipe2" class="cursor-pointer bg-hospital-50 rounded-3xl p-6 border-2 border-hospital-600 shadow-md transition-all">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-hospital-600 text-white">Paling Banyak (90-95%)</span>
+                        <i data-lucide="users" class="w-7 h-7 text-hospital-700"></i>
+                    </div>
+                    <h4 class="font-heading font-bold text-xl text-slate-900 mb-2">Diabetes Tipe 2</h4>
+                    <p class="text-slate-700 text-sm mb-4">Tubuh masih memproduksi insulin, tetapi sel tubuh kebal (resistensi insulin) atau jumlahnya tidak mencukupi. Sangat terkait gaya hidup.</p>
+                    <div class="pt-3 border-t border-hospital-200 text-sm font-semibold text-hospital-800 flex items-center justify-between">
+                        <span>Dapat dicegah & dikendalikan</span>
+                        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                    </div>
+                </div>
+
+                <!-- DM Gestasional -->
+                <div onclick="selectDMType('gestasional')" id="card-gestasional" class="cursor-pointer bg-white rounded-3xl p-6 border-2 border-slate-200 hover:border-hospital-500 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-purple-100 text-purple-800">Kehamilan</span>
+                        <i data-lucide="heart" class="w-7 h-7 text-purple-600"></i>
+                    </div>
+                    <h4 class="font-heading font-bold text-xl text-slate-900 mb-2">Diabetes Gestasional</h4>
+                    <p class="text-slate-600 text-sm mb-4">Kadar gula darah tinggi yang muncul pertama kali saat masa kehamilan akibat perubahan hormon plasenta.</p>
+                    <div class="pt-3 border-t border-slate-100 text-sm font-semibold text-purple-700 flex items-center justify-between">
+                        <span>Perlu kontrol ketat demi ibu & janin</span>
+                        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panel Detail Faktor Risiko Dinamis -->
+            <div id="dm-type-detail" class="mt-6 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                <!-- Diisi melalui JavaScript -->
+            </div>
+        </section>
+
+        <!-- 3. GEJALA KLASIK (3P + GEJALA PENYERTA) -->
+        <section id="gejala" class="scroll-mt-32">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-amber-800 font-bold tracking-wider uppercase text-sm bg-amber-100 px-3.5 py-1.5 rounded-full">Bagian 2 • Kenali Sinyal Tubuh</span>
+                <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 mt-3">Gejala Klasik "3P" & Gejala Penyerta</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                    Waspadai tiga gejala utama (<strong>3P</strong>) serta gejala penyerta berikut ini. Segera periksakan gula darah Anda jika mengalaminya.
+                </p>
+            </div>
+
+            <!-- 3 Gejala Klasik Utama -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <!-- Poliuria -->
+                <div class="bg-gradient-to-b from-amber-50 to-white rounded-3xl p-6 sm:p-8 border-2 border-amber-200 shadow-sm">
+                    <div class="w-16 h-16 rounded-2xl bg-amber-500 text-white flex items-center justify-center mb-5 shadow-md">
+                        <i data-lucide="droplets" class="w-9 h-9"></i>
+                    </div>
+                    <div class="inline-block px-3 py-1 rounded-lg bg-amber-200 text-amber-900 font-extrabold text-xs mb-2">1. POLIURIA</div>
+                    <h3 class="font-heading font-bold text-2xl text-slate-900 mb-2">Sering Buang Air Kecil</h3>
+                    <p class="text-slate-700 leading-relaxed">
+                        Terutama terbangun berkali-kali di <strong>malam hari</strong> untuk kencing. Ginjal bekerja ekstra membuang kelebihan gula lewat urine.
+                    </p>
+                </div>
+
+                <!-- Polidipsia -->
+                <div class="bg-gradient-to-b from-sky-50 to-white rounded-3xl p-6 sm:p-8 border-2 border-sky-200 shadow-sm">
+                    <div class="w-16 h-16 rounded-2xl bg-sky-600 text-white flex items-center justify-center mb-5 shadow-md">
+                        <i data-lucide="glass-water" class="w-9 h-9"></i>
+                    </div>
+                    <div class="inline-block px-3 py-1 rounded-lg bg-sky-200 text-sky-900 font-extrabold text-xs mb-2">2. POLIDIPSIA</div>
+                    <h3 class="font-heading font-bold text-2xl text-slate-900 mb-2">Sering Merasa Haus</h3>
+                    <p class="text-slate-700 leading-relaxed">
+                        Rasa haus berlebihan dan tenggorokan kering terus-menerus meskipun sudah minum banyak air, akibat cairan tubuh banyak terbuang lewat urine.
+                    </p>
+                </div>
+
+                <!-- Polifagia -->
+                <div class="bg-gradient-to-b from-emerald-50 to-white rounded-3xl p-6 sm:p-8 border-2 border-emerald-200 shadow-sm">
+                    <div class="w-16 h-16 rounded-2xl bg-emerald-600 text-white flex items-center justify-center mb-5 shadow-md">
+                        <i data-lucide="utensils" class="w-9 h-9"></i>
+                    </div>
+                    <div class="inline-block px-3 py-1 rounded-lg bg-emerald-200 text-emerald-900 font-extrabold text-xs mb-2">3. POLIFAGIA</div>
+                    <h3 class="font-heading font-bold text-2xl text-slate-900 mb-2">Sering Merasa Lapar</h3>
+                    <p class="text-slate-700 leading-relaxed">
+                        Cepat lapar padahal baru saja makan. Karena gula tidak bisa masuk ke dalam sel tubuh, sel mengirim sinyal "kelaparan" terus-menerus.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Gejala Penyerta Lainnya -->
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+                <h3 class="font-heading font-bold text-lg sm:text-xl text-slate-900 mb-5 flex items-center gap-2">
+                    <i data-lucide="alert-circle" class="w-6 h-6 text-hospital-600"></i>
+                    <span>Gejala Penyerta yang Sering Menyertai:</span>
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <i data-lucide="trending-down" class="w-6 h-6 text-rose-600 shrink-0 mt-0.5"></i>
+                        <div>
+                            <h4 class="font-bold text-slate-900">Berat Badan Turun Drastis</h4>
+                            <p class="text-sm text-slate-600">Turun tanpa sebab jelas meski nafsu makan tinggi.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <i data-lucide="zap" class="w-6 h-6 text-amber-600 shrink-0 mt-0.5"></i>
+                        <div>
+                            <h4 class="font-bold text-slate-900">Kesemutan & Kebas</h4>
+                            <p class="text-sm text-slate-600">Terasa baal atau nyeri menusuk di ujung jari tangan & kaki.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <i data-lucide="bandage" class="w-6 h-6 text-red-600 shrink-0 mt-0.5"></i>
+                        <div>
+                            <h4 class="font-bold text-slate-900">Luka Sulit Sembuh</h4>
+                            <p class="text-sm text-slate-600">Goresan kecil atau bisul mudah terinfeksi dan lama kering.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <i data-lucide="eye" class="w-6 h-6 text-indigo-600 shrink-0 mt-0.5"></i>
+                        <div>
+                            <h4 class="font-bold text-slate-900">Pandangan Kabur & Lemas</h4>
+                            <p class="text-sm text-slate-600">Mata cepat buram, gatal di kulit, dan tubuh mudah lelah.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. KALKULATOR CEK KADAR GULA DARAH & SKRINING RISIKO MANDIRI -->
+        <section id="cek-gula" class="scroll-mt-32">
+            <div class="bg-gradient-to-br from-trust-900 via-hospital-900 to-slate-900 rounded-3xl p-6 sm:p-10 text-white shadow-xl">
+                <div class="max-w-3xl mb-8">
+                    <span class="text-amber-300 font-bold tracking-wider uppercase text-sm bg-white/10 px-3.5 py-1.5 rounded-full">Bagian 3 • Alat Bantu Edukasi Interaktif</span>
+                    <h2 class="font-heading text-2xl sm:text-4xl font-extrabold mt-3">Cek Kadar Gula Darah & Risiko Mandiri</h2>
+                    <p class="text-hospital-100 mt-2 text-base sm:text-lg">
+                        Masukkan hasil pemeriksaan gula darah Anda (dalam satuan <strong>mg/dL</strong>) atau jawab ceklis risiko sederhana di bawah ini.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                    <!-- Kolom Kiri: Kalkulator Kadar Gula Darah -->
+                    <div class="lg:col-span-6 bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-lg">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-12 h-12 rounded-2xl bg-hospital-100 text-hospital-700 flex items-center justify-center">
+                                <i data-lucide="calculator" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-heading font-bold text-xl text-slate-900">Cek Kategori Gula Darah</h3>
+                                <p class="text-sm text-slate-500">Berdasarkan Pedoman PERKENI</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-5">
+                            <div>
+                                <label class="block text-sm font-bold text-slate-700 mb-2">1. Pilih Jenis Pemeriksaan:</label>
+                                <div class="grid grid-cols-2 gap-3">
+                                    <button type="button" onclick="setBloodTestType('gdp')" id="btn-test-gdp" class="py-3 px-4 rounded-xl border-2 border-hospital-600 bg-hospital-50 text-hospital-900 font-bold text-sm text-center transition">
+                                        Gula Darah Puasa (GDP)
+                                        <span class="block text-xs font-normal text-slate-600 mt-0.5">Puasa min. 8 jam</span>
+                                    </button>
+                                    <button type="button" onclick="setBloodTestType('gds')" id="btn-test-gds" class="py-3 px-4 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-bold text-sm text-center hover:border-hospital-400 transition">
+                                        Gula Darah Sewaktu (GDS)
+                                        <span class="block text-xs font-normal text-slate-500 mt-0.5">Kapan saja tanpa puasa</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="glucose-input" class="block text-sm font-bold text-slate-700 mb-2">2. Masukkan Angka Gula Darah (mg/dL):</label>
+                                <div class="relative">
+                                    <input type="number" id="glucose-input" min="20" max="900" placeholder="Contoh: 115" class="w-full text-2xl font-extrabold text-slate-900 bg-slate-50 border-2 border-slate-300 focus:border-hospital-600 focus:bg-white rounded-2xl px-4 py-3.5 pr-20 outline-none transition">
+                                    <span class="absolute right-4 top-1/2 -translate-y-1/2 font-bold text-slate-500">mg/dL</span>
+                                </div>
+                            </div>
+
+                            <button type="button" onclick="calculateGlucose()" class="w-full bg-hospital-600 hover:bg-hospital-700 text-white font-extrabold py-4 rounded-2xl shadow-md hover:shadow-lg transition text-base sm:text-lg flex items-center justify-center gap-2">
+                                <i data-lucide="search-check" class="w-5 h-5"></i>
+                                <span>Lihat Hasil & Edukasi</span>
+                            </button>
+
+                            <!-- Kotak Hasil Kalkulator Gula Darah -->
+                            <div id="glucose-result" class="hidden rounded-2xl p-5 border-2 transition-all">
+                                <!-- Diisi oleh JS -->
+                            </div>
+                        </div>
+
+                        <p class="text-xs text-slate-500 mt-5 pt-4 border-t border-slate-100 leading-relaxed">
+                            <strong>Catatan Penting:</strong> Hasil ini bersifat informasi edukasi awal dan <strong>bukan diagnosis medis</strong>. Diagnosis pasti diabetes hanya dapat ditegakkan oleh dokter melalui pemeriksaan laboratorium terstandar.
+                        </p>
+                    </div>
+
+                    <!-- Kolom Kanan: Ceklis Skrining Risiko Sederhana -->
+                    <div class="lg:col-span-6 bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-lg flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3 mb-6">
+                                <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center">
+                                    <i data-lucide="clipboard-check" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-heading font-bold text-xl text-slate-900">Cek Faktor Risiko Diabetes</h3>
+                                    <p class="text-sm text-slate-500">Centang kondisi yang sesuai dengan Anda</p>
+                                </div>
+                            </div>
+
+                            <div class="space-y-3" id="risk-checklist">
+                                <label class="flex items-center gap-3 p-3.5 rounded-2xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+                                    <input type="checkbox" value="2" onchange="calculateRisk()" class="w-5 h-5 accent-hospital-600 rounded">
+                                    <span class="text-slate-800 font-medium">Usia di atas 45 tahun</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3.5 rounded-2xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+                                    <input type="checkbox" value="3" onchange="calculateRisk()" class="w-5 h-5 accent-hospital-600 rounded">
+                                    <span class="text-slate-800 font-medium">Ada keluarga kandung (orang tua/saudara) penderita diabetes</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3.5 rounded-2xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+                                    <input type="checkbox" value="2" onchange="calculateRisk()" class="w-5 h-5 accent-hospital-600 rounded">
+                                    <span class="text-slate-800 font-medium">Berat badan berlebih / obesitas (perut buncit)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3.5 rounded-2xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+                                    <input type="checkbox" value="2" onchange="calculateRisk()" class="w-5 h-5 accent-hospital-600 rounded">
+                                    <span class="text-slate-800 font-medium">Jarang berolahraga (kurang dari 150 menit/minggu)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3.5 rounded-2xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition">
+                                    <input type="checkbox" value="2" onchange="calculateRisk()" class="w-5 h-5 accent-hospital-600 rounded">
+                                    <span class="text-slate-800 font-medium">Memiliki tekanan darah tinggi (hipertensi) atau kolesterol tinggi</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Hasil Skrining Risiko -->
+                        <div id="risk-result-box" class="mt-6 p-5 rounded-2xl bg-slate-100 border border-slate-200">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="text-sm font-bold text-slate-600">Tingkat Risiko Anda:</span>
+                                <span id="risk-badge" class="px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">Risiko Rendah</span>
+                            </div>
+                            <p id="risk-advice" class="text-sm text-slate-700 mt-1">
+                                Pertahankan gaya hidup sehat! Lakukan pemeriksaan gula darah rutin minimal 1 tahun sekali.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PANDUAN PIRING MAKAN MODEL T (ISI PIRINGKU UNTUK DIABETESI) -->
+        <section id="piring-t" class="scroll-mt-32">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-emerald-800 font-bold tracking-wider uppercase text-sm bg-emerald-100 px-3.5 py-1.5 rounded-full">Bagian 4 • Pengaturan Makan</span>
+                <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 mt-3">Panduan Piring Makan Model "T"</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                    Penderita diabetes <strong>tetap boleh makan enak dan kenyang</strong>, asalkan porsinya diatur mengikuti <strong>Piring Model T</strong>. Klik bagian piring di bawah untuk melihat contoh makanan lokal Indonesia!
+                </p>
+            </div>
+
+            <div class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-md">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Visualisasi Piring Model T Interaktif (SVG) -->
+                    <div class="lg:col-span-6 flex flex-col items-center">
+                        <div class="relative w-full max-w-[360px] aspect-square">
+                            <svg viewBox="0 0 320 320" class="w-full h-full drop-shadow-lg">
+                                <!-- Bingkai Piring Luar -->
+                                <circle cx="160" cy="160" r="154" fill="#f8fafc" stroke="#cbd5e1" stroke-width="6"/>
+                                
+                                <!-- 1/2 Piring Atas: Sayur Non-Tepung -->
+                                <path onclick="selectPlatePart('sayur')" id="plate-sayur" class="plate-segment"
+                                      d="M 20,160 A 140,140 0 0,1 300,160 Z" 
+                                      fill="#10b981" stroke="#ffffff" stroke-width="4"/>
+                                
+                                <!-- 1/4 Piring Kiri Bawah: Karbohidrat Kompleks -->
+                                <path onclick="selectPlatePart('karbo')" id="plate-karbo" class="plate-segment"
+                                      d="M 160,160 L 20,160 A 140,140 0 0,0 160,300 Z" 
+                                      fill="#f59e0b" stroke="#ffffff" stroke-width="4"/>
+
+                                <!-- 1/4 Piring Kanan Bawah: Protein Sehat -->
+                                <path onclick="selectPlatePart('protein')" id="plate-protein" class="plate-segment"
+                                      d="M 160,160 L 160,300 A 140,140 0 0,0 300,160 Z" 
+                                      fill="#3b82f6" stroke="#ffffff" stroke-width="4"/>
+
+                                <!-- Garis Huruf T Tebal di Tengah -->
+                                <line x1="20" y1="160" x2="300" y2="160" stroke="#ffffff" stroke-width="6"/>
+                                <line x1="160" y1="160" x2="160" y2="300" stroke="#ffffff" stroke-width="6"/>
+
+                                <!-- Label Teks di Dalam Piring -->
+                                <text x="160" y="95" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="18" pointer-events="none">1/2 PIRING</text>
+                                <text x="160" y="118" text-anchor="middle" fill="#ecfdf5" font-family="Inter, sans-serif" font-weight="600" font-size="13" pointer-events="none">Sayuran Non-Tepung</text>
+
+                                <text x="95" y="210" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16" pointer-events="none">1/4</text>
+                                <text x="95" y="230" text-anchor="middle" fill="#fffbeb" font-family="Inter, sans-serif" font-weight="600" font-size="12" pointer-events="none">Karbohidrat</text>
+
+                                <text x="225" y="210" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16" pointer-events="none">1/4</text>
+                                <text x="225" y="230" text-anchor="middle" fill="#eff6ff" font-family="Inter, sans-serif" font-weight="600" font-size="12" pointer-events="none">Protein</text>
+                            </svg>
+                        </div>
+
+                        <!-- Tombol Pilihan Cepat Bagian Piring -->
+                        <div class="flex flex-wrap justify-center gap-2 mt-5">
+                            <button onclick="selectPlatePart('sayur')" id="btn-plate-sayur" class="px-4 py-2 rounded-xl text-sm font-bold bg-emerald-600 text-white shadow transition">
+                                1/2 Sayur
+                            </button>
+                            <button onclick="selectPlatePart('karbo')" id="btn-plate-karbo" class="px-4 py-2 rounded-xl text-sm font-bold bg-amber-100 text-amber-900 hover:bg-amber-200 transition">
+                                1/4 Karbohidrat
+                            </button>
+                            <button onclick="selectPlatePart('protein')" id="btn-plate-protein" class="px-4 py-2 rounded-xl text-sm font-bold bg-blue-100 text-blue-900 hover:bg-blue-200 transition">
+                                1/4 Protein
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Detail Contoh Makanan Lokal Indonesia -->
+                    <div class="lg:col-span-6 space-y-6">
+                        <div id="plate-detail-card" class="rounded-3xl p-6 sm:p-8 bg-emerald-50 border-2 border-emerald-200 transition-all">
+                            <!-- Diisi oleh JS -->
+                        </div>
+
+                        <!-- Prinsip 3J (Jadwal, Jumlah, Jenis) -->
+                        <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200">
+                            <h4 class="font-heading font-bold text-slate-900 mb-3 flex items-center gap-2">
+                                <i data-lucide="clock" class="w-5 h-5 text-hospital-600"></i>
+                                <span>Ingat Prinsip Makan "3J" untuk Diabetesi:</span>
+                            </h4>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm">
+                                <div class="bg-white p-3 rounded-xl border border-slate-100">
+                                    <strong class="text-hospital-700 block">1. Tepat JADWAL</strong>
+                                    <span class="text-slate-600">3x makan utama & 2x selingan buah/snack sehat teratur.</span>
+                                </div>
+                                <div class="bg-white p-3 rounded-xl border border-slate-100">
+                                    <strong class="text-hospital-700 block">2. Tepat JUMLAH</strong>
+                                    <span class="text-slate-600">Sesuai kebutuhan kalori harian (tidak berlebihan).</span>
+                                </div>
+                                <div class="bg-white p-3 rounded-xl border border-slate-100">
+                                    <strong class="text-hospital-700 block">3. Tepat JENIS</strong>
+                                    <span class="text-slate-600">Tinggi serat, batasi gula murni, gorengan & santan kental.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. 5 PILAR PENGELOLAAN DIABETES MELITUS -->
+        <section id="lima-pilar" class="scroll-mt-32">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-hospital-700 font-bold tracking-wider uppercase text-sm bg-hospital-100 px-3.5 py-1.5 rounded-full">Bagian 5 • Kunci Keberhasilan</span>
+                <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 mt-3">5 Pilar Pengelolaan Diabetes</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                    Pengendalian diabetes yang sukses bertumpu pada 5 pilar utama berikut. Klik setiap pilar untuk membaca panduannya.
+                </p>
+            </div>
+
+            <!-- Navigasi Tab 5 Pilar -->
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5 mb-6" role="tablist">
+                <button onclick="selectPillar(0)" id="pillar-tab-0" class="tab-active flex flex-col items-center justify-center p-4 rounded-2xl border-2 border-hospital-700 font-bold text-sm text-center transition">
+                    <i data-lucide="book-open" class="w-6 h-6 mb-1.5"></i>
+                    <span>1. Edukasi</span>
+                </button>
+                <button onclick="selectPillar(1)" id="pillar-tab-1" class="bg-white text-slate-700 hover:bg-hospital-50 flex flex-col items-center justify-center p-4 rounded-2xl border-2 border-slate-200 font-bold text-sm text-center transition">
+                    <i data-lucide="apple" class="w-6 h-6 mb-1.5 text-emerald-600"></i>
+                    <span>2. Terapi Nutrisi</span>
+                </button>
+                <button onclick="selectPillar(2)" id="pillar-tab-2" class="bg-white text-slate-700 hover:bg-hospital-50 flex flex-col items-center justify-center p-4 rounded-2xl border-2 border-slate-200 font-bold text-sm text-center transition">
+                    <i data-lucide="footprints" class="w-6 h-6 mb-1.5 text-amber-600"></i>
+                    <span>3. Latihan Jasmani</span>
+                </button>
+                <button onclick="selectPillar(3)" id="pillar-tab-3" class="bg-white text-slate-700 hover:bg-hospital-50 flex flex-col items-center justify-center p-4 rounded-2xl border-2 border-slate-200 font-bold text-sm text-center transition">
+                    <i data-lucide="pill" class="w-6 h-6 mb-1.5 text-blue-600"></i>
+                    <span>4. Obat & Insulin</span>
+                </button>
+                <button onclick="selectPillar(4)" id="pillar-tab-4" class="col-span-2 sm:col-span-1 bg-white text-slate-700 hover:bg-hospital-50 flex flex-col items-center justify-center p-4 rounded-2xl border-2 border-slate-200 font-bold text-sm text-center transition">
+                    <i data-lucide="gauge" class="w-6 h-6 mb-1.5 text-rose-600"></i>
+                    <span>5. Pantau Gula</span>
+                </button>
+            </div>
+
+            <!-- Konten Tab 5 Pilar -->
+            <div id="pillar-content" class="bg-white rounded-3xl p-6 sm:p-10 border-2 border-hospital-200 shadow-md">
+                <!-- Diisi oleh JS -->
+            </div>
+        </section>
+
+        <!-- 7. MITOS VS FAKTA DIABETES -->
+        <section id="mitos-fakta" class="scroll-mt-32">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-purple-800 font-bold tracking-wider uppercase text-sm bg-purple-100 px-3.5 py-1.5 rounded-full">Bagian 6 • Luruskan Kesalahpahaman</span>
+                <h2 class="font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 mt-3">Mitos vs Fakta Seputar Diabetes</h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                    Banyak informasi keliru yang membuat pasien takut berobat. Klik setiap pernyataan di bawah untuk membuka fakta medisnya!
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="myths-container">
+                <!-- Kartu Mitos vs Fakta dirender via JS agar interaktif -->
+            </div>
+        </section>
+
+        <!-- 8. TANDA BAHAYA (HIPOGLIKEMIA & HIPERGLIKEMIA) & ATURAN 15-15 -->
+        <section id="tanda-bahaya" class="scroll-mt-32">
+            <div class="bg-red-50 border-4 border-red-300 rounded-3xl p-6 sm:p-10 shadow-lg">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-red-200">
+                    <div class="flex items-center gap-4">
+                        <div class="w-16 h-16 rounded-2xl bg-red-600 text-white flex items-center justify-center shrink-0 shadow-md animate-pulse">
+                            <i data-lucide="siren" class="w-9 h-9"></i>
+                        </div>
+                        <div>
+                            <span class="text-red-700 font-extrabold uppercase tracking-wider text-xs sm:text-sm">Bagian 7 • Kegawatdaruratan</span>
+                            <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-red-950">Tanda Bahaya & Kapan Harus ke IGD</h2>
+                        </div>
+                    </div>
+                    <span class="inline-flex items-center gap-2 bg-red-600 text-white font-bold px-4 py-2.5 rounded-2xl text-sm shadow">
+                        <i data-lucide="phone-call" class="w-4 h-4"></i>
+                        <span>Segera ke IGD Rumah Sakit Terdekat!</span>
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-8">
+                    <!-- Kolom 1: HIPOGLIKEMIA (Gula Darah Terlalu Rendah) -->
+                    <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-amber-400 shadow-sm">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3.5 py-1 rounded-full bg-amber-100 text-amber-900 font-extrabold text-sm">GULA DARAH &lt; 70 mg/dL</span>
+                            <i data-lucide="arrow-down-circle" class="w-7 h-7 text-amber-600"></i>
+                        </div>
+                        <h3 class="font-heading font-extrabold text-2xl text-slate-900 mb-2">1. Hipoglikemia (Gula Terlalu Rendah)</h3>
+                        <p class="text-slate-600 text-sm mb-4">Sangat berbahaya jika tidak segera ditangani karena otak kekurangan energi. Sering terjadi jika telat makan setelah minum obat/suntik insulin.</p>
+                        
+                        <div class="bg-amber-50 rounded-2xl p-4 mb-5">
+                            <h4 class="font-bold text-amber-950 text-sm mb-2">Gejala Hipoglikemia:</h4>
+                            <ul class="grid grid-cols-2 gap-2 text-sm text-slate-800">
+                                <li class="flex items-center gap-1.5"><span class="text-amber-600 font-bold">•</span> Keringat dingin</li>
+                                <li class="flex items-center gap-1.5"><span class="text-amber-600 font-bold">•</span> Gemetar (tremor)</li>
+                                <li class="flex items-center gap-1.5"><span class="text-amber-600 font-bold">•</span> Jantung berdebar</li>
+                                <li class="flex items-center gap-1.5"><span class="text-amber-600 font-bold">•</span> Pusing & pandangan gelap</li>
+                                <li class="flex items-center gap-1.5"><span class="text-amber-600 font-bold">•</span> Lemas & lapar mendadak</li>
+                                <li class="flex items-center gap-1.5"><span class="text-amber-600 font-bold">•</span> Bingung / bicara melantur</li>
+                            </ul>
+                        </div>
+
+                        <!-- Pertolongan Pertama Aturan 15-15 -->
+                        <div class="bg-emerald-50 border-2 border-emerald-500 rounded-2xl p-5">
+                            <h4 class="font-heading font-extrabold text-emerald-950 text-base mb-2 flex items-center gap-2">
+                                <i data-lucide="first-aid-kit" class="w-5 h-5 text-emerald-700"></i>
+                                <span>Pertolongan Pertama: ATURAN 15 - 15</span>
+                            </h4>
+                            <ol class="space-y-2 text-sm text-slate-800 list-decimal list-inside">
+                                <li><strong>Bila pasien SADAR:</strong> Berikan <strong>15 gram gula murni</strong> (1 sendok makan gula pasir dilarutkan dalam segelas air, atau 3-4 butir permen manis, atau 1/2 gelas teh manis).</li>
+                                <li><strong>Tunggu 15 menit</strong>, lalu cek kembali gula darahnya.</li>
+                                <li>Jika masih <strong>&lt; 70 mg/dL</strong>, ulangi langkah 1. Setelah membaik, segera makan makanan utama.</li>
+                                <li class="text-red-700 font-bold">Bila pasien PINGSAN / TIDAK SADAR: JANGAN beri makan/minum lewat mulut (risiko tersedak). Segera bawa ke IGD!</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <!-- Kolom 2: HIPERGLIKEMIA BERAT (Gula Darah Sangat Tinggi) -->
+                    <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-red-400 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-3.5 py-1 rounded-full bg-red-100 text-red-900 font-extrabold text-sm">GULA DARAH &gt; 250 - 300 mg/dL</span>
+                                <i data-lucide="arrow-up-circle" class="w-7 h-7 text-red-600"></i>
+                            </div>
+                            <h3 class="font-heading font-extrabold text-2xl text-slate-900 mb-2">2. Hiperglikemia Berat (Krisis Gula Tinggi)</h3>
+                            <p class="text-slate-600 text-sm mb-4">Kadar gula darah melonjak drastis hingga memicu penumpukan zat asam berbahaya di darah (Ketoasidosis Diabetik) atau dehidrasi berat.</p>
+
+                            <div class="bg-red-50 rounded-2xl p-4 mb-5">
+                                <h4 class="font-bold text-red-950 text-sm mb-2">Tanda Bahaya yang Wajib Segera ke IGD:</h4>
+                                <ul class="space-y-2 text-sm text-slate-800">
+                                    <li class="flex items-start gap-2"><i data-lucide="alert-triangle" class="w-4 h-4 text-red-600 shrink-0 mt-0.5"></i><span>Mual hebat dan muntah terus-menerus</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="alert-triangle" class="w-4 h-4 text-red-600 shrink-0 mt-0.5"></i><span>Napas cepat dan dalam (terkadang napas berbau buah/aseton)</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="alert-triangle" class="w-4 h-4 text-red-600 shrink-0 mt-0.5"></i><span>Nyeri perut hebat dan dehidrasi berat (mulut sangat kering)</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="alert-triangle" class="w-4 h-4 text-red-600 shrink-0 mt-0.5"></i><span>Gelisah, mengantuk berat, hingga penurunan kesadaran</span></li>
+                                    <li class="flex items-start gap-2"><i data-lucide="alert-triangle" class="w-4 h-4 text-red-600 shrink-0 mt-0.5"></i><span>Luka di kaki menghitam, bernanah, atau disertai demam tinggi</span></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-900 text-white rounded-2xl p-5">
+                            <p class="text-sm font-semibold text-amber-300 mb-1">Pesan Keselamatan Pasien:</p>
+                            <p class="text-sm text-slate-200 leading-relaxed">
+                                Jangan pernah menghentikan obat diabetes atau suntikan insulin secara mendadak tanpa seizin dokter, terutama saat sedang sakit infeksi atau demam.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 9. FOOTER & AJAKAN KONSULTASI POLI -->
+    <footer class="bg-hospital-950 text-white mt-16 border-t-4 border-hospital-600">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pb-10 border-b border-hospital-800">
+                <div class="lg:col-span-8 space-y-3">
+                    <div class="inline-flex items-center gap-2 text-hospital-300 font-bold text-sm">
+                        <i data-lucide="stethoscope" class="w-5 h-5"></i>
+                        <span>LAYANAN KONSULTASI RUMAH SAKIT</span>
+                    </div>
+                    <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-white">
+                        Punya Pertanyaan Seputar Diabetes atau Pola Makan?
+                    </h2>
+                    <p class="text-hospital-100 text-base leading-relaxed max-w-2xl">
+                        Jangan ragu untuk berkonsultasi langsung dengan <strong>Dokter Spesialis Penyakit Dalam</strong>, <strong>Klinik Edukasi Diabetes</strong>, atau <strong>Poli Gizi Klinik</strong> kami. Tim kesehatan kami siap mendampingi Anda dan keluarga.
+                    </p>
+                </div>
+
+                <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
+                    <div class="bg-hospital-900 border border-hospital-700 rounded-2xl p-4 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-hospital-600 flex items-center justify-center shrink-0">
+                            <i data-lucide="building-2" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <span class="font-bold text-sm block">Poliklinik Penyakit Dalam</span>
+                            <span class="text-xs text-hospital-300">Pemeriksaan & Pengaturan Terapi Obat</span>
+                        </div>
+                    </div>
+                    <div class="bg-hospital-900 border border-hospital-700 rounded-2xl p-4 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-600 flex items-center justify-center shrink-0">
+                            <i data-lucide="salad" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <span class="font-bold text-sm block">Poliklinik Konsultasi Gizi</span>
+                            <span class="text-xs text-hospital-300">Perencanaan Menu & Piring Model T</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-hospital-300">
+                <p>
+                    <strong>Materi Edukasi PKRS (Promosi Kesehatan Rumah Sakit)</strong> • Disusun berdasarkan Pedoman Pengelolaan dan Pencegahan Diabetes Melitus Tipe 2 (PERKENI) & Kemenkes RI.
+                </p>
+                <a href="#" class="inline-flex items-center gap-1.5 text-white font-bold hover:text-amber-300 transition shrink-0">
+                    <i data-lucide="arrow-up" class="w-4 h-4"></i>
+                    <span>Kembali ke Atas</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT INTERAKTIF -->
+    <script>
+        // Inisialisasi Lucide Icons
+        lucide.createIcons();
+
+        // 1. KONTROL AKSESIBILITAS UKURAN HURUF (Normal / Besar / Sangat Besar)
+        function setFontSize(size) {
+            const html = document.documentElement;
+            html.classList.remove('font-large', 'font-xlarge');
+            
+            // Reset tombol aktif
+            ['normal', 'large', 'xlarge'].forEach(s => {
+                const btn = document.getElementById(`btn-font-${s}`);
+                btn.classList.remove('bg-white', 'text-hospital-900');
+                btn.classList.add('text-white');
+            });
+
+            if (size === 'large') html.classList.add('font-large');
+            if (size === 'xlarge') html.classList.add('font-xlarge');
+
+            const activeBtn = document.getElementById(`btn-font-${size}`);
+            activeBtn.classList.remove('text-white');
+            activeBtn.classList.add('bg-white', 'text-hospital-900');
+        }
+
+        // 2. MODE PRESENTASI LAYAR TV RUANG TUNGGU
+        let isTVMode = false;
+        function toggleTVMode() {
+            isTVMode = !isTVMode;
+            const body = document.body;
+            const btnText = document.getElementById('tv-mode-text');
+
+            if (isTVMode) {
+                body.classList.add('tv-mode');
+                setFontSize('large');
+                btnText.textContent = 'Keluar TV';
+                if (document.documentElement.requestFullscreen) {
+                    document.documentElement.requestFullscreen().catch(() => {});
+                }
+            } else {
+                body.classList.remove('tv-mode');
+                setFontSize('normal');
+                btnText.textContent = 'Mode TV';
+                if (document.exitFullscreen && document.fullscreenElement) {
+                    document.exitFullscreen().catch(() => {});
+                }
+            }
+        }
+
+        // 3. DATA & INTERAKSI JENIS DIABETES
+        const dmTypesData = {
+            tipe1: {
+                title: 'Detail & Faktor Risiko Diabetes Tipe 1',
+                badgeColor: 'bg-blue-100 text-blue-800',
+                badgeText: 'DM Tipe 1',
+                description: 'Pada Diabetes Tipe 1, sistem kekebalan tubuh keliru menyerang sel penghasil insulin di pankreas. Akibatnya, tubuh tidak memiliki insulin sama sekali.',
+                risks: [
+                    'Riwayat keluarga (orang tua atau saudara kandung) dengan DM Tipe 1',
+                    'Faktor genetik / kerentanan autoimun tertentu',
+                    'Umumnya muncul pada usia anak-anak, remaja, atau dewasa muda'
+                ],
+                management: 'Memerlukan suntikan insulin setiap hari secara teratur, pemantauan gula darah ketat, serta pengaturan pola makan seimbang.'
+            },
+            tipe2: {
+                title: 'Detail & Faktor Risiko Diabetes Tipe 2 (Paling Sering Terjadi)',
+                badgeColor: 'bg-hospital-100 text-hospital-800',
+                badgeText: 'DM Tipe 2',
+                description: 'Merupakan 90-95% dari seluruh kasus diabetes. Tubuh masih membuat insulin, namun jumlahnya kurang atau sel-sel tubuh tidak merespons insulin dengan baik (resistensi insulin).',
+                risks: [
+                    'Kelebihan berat badan / obesitas (lingkar perut > 90 cm pada pria, > 80 cm pada wanita)',
+                    'Kurang aktivitas fisik dan sering duduk terlalu lama',
+                    'Pola makan tinggi gula, tepung olahan, minuman manis, dan gorengan',
+                    'Usia ≥ 45 tahun atau memiliki riwayat keluarga diabetes',
+                    'Memiliki tekanan darah tinggi (hipertensi) atau kolesterol tinggi'
+                ],
+                management: 'Dapat dicegah dan dikendalikan melalui perubahan gaya hidup sehat (Piring Model T & olahraga) serta obat minum atau insulin sesuai anjuran dokter.'
+            },
+            gestasional: {
+                title: 'Detail & Faktor Risiko Diabetes Gestasional (Pada Ibu Hamil)',
+                badgeColor: 'bg-purple-100 text-purple-800',
+                badgeText: 'DM Gestasional',
+                description: 'Terjadi pada ibu hamil yang sebelumnya tidak memiliki diabetes. Hormon kehamilan menghambat kerja insulin sehingga gula darah naik, biasanya terdeteksi pada usia kehamilan 24–28 minggu.',
+                risks: [
+                    'Ibu hamil dengan berat badan berlebih sebelum hamil',
+                    'Riwayat melahirkan bayi besar (berat lahir ≥ 4 kg)',
+                    'Riwayat diabetes gestasional pada kehamilan sebelumnya',
+                    'Riwayat keluarga dengan Diabetes Tipe 2'
+                ],
+                management: 'Perlu kontrol rutin ke dokter kandungan & ahli gizi. Umumnya gula darah kembali normal setelah melahirkan, namun ibu berisiko lebih tinggi terkena DM Tipe 2 di kemudian hari.'
+            }
+        };
+
+        function selectDMType(type) {
+            // Update tampilan kartu
+            ['tipe1', 'tipe2', 'gestasional'].forEach(t => {
+                const card = document.getElementById(`card-${t}`);
+                if (t === type) {
+                    card.classList.remove('bg-white', 'border-slate-200');
+                    card.classList.add('bg-hospital-50', 'border-hospital-600', 'shadow-md');
+                } else {
+                    card.classList.add('bg-white', 'border-slate-200');
+                    card.classList.remove('bg-hospital-50', 'border-hospital-600', 'shadow-md');
+                }
+            });
+
+            const data = dmTypesData[type];
+            const detailBox = document.getElementById('dm-type-detail');
+            detailBox.innerHTML = `
+                <div class="flex flex-wrap items-center gap-3 mb-3">
+                    <span class="px-3 py-1 rounded-full text-xs font-extrabold ${data.badgeColor}">${data.badgeText}</span>
+                    <h4 class="font-heading font-bold text-xl text-slate-900">${data.title}</h4>
+                </div>
+                <p class="text-slate-700 leading-relaxed mb-5">${data.description}</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-slate-50 p-5 rounded-2xl border border-slate-100">
+                        <h5 class="font-bold text-slate-900 mb-2.5 flex items-center gap-2">
+                            <i data-lucide="alert-circle" class="w-5 h-5 text-amber-600"></i>
+                            <span>Faktor Risiko Utama:</span>
+                        </h5>
+                        <ul class="space-y-2 text-sm text-slate-700">
+                            ${data.risks.map(r => `<li class="flex items-start gap-2"><span class="text-hospital-600 font-bold">✓</span><span>${r}</span></li>`).join('')}
+                        </ul>
+                    </div>
+                    <div class="bg-hospital-50 p-5 rounded-2xl border border-hospital-100 flex flex-col justify-center">
+                        <h5 class="font-bold text-hospital-900 mb-2 flex items-center gap-2">
+                            <i data-lucide="shield-check" class="w-5 h-5 text-hospital-700"></i>
+                            <span>Langkah Penanganan:</span>
+                        </h5>
+                        <p class="text-sm text-slate-700 leading-relaxed">${data.management}</p>
+                    </div>
+                </div>
+            `;
+            lucide.createIcons();
+        }
+        // Render default DM Tipe 2 saat halaman dimuat
+        selectDMType('tipe2');
+
+        // 4. KALKULATOR KADAR GULA DARAH (GDP & GDS)
+        let currentTestType = 'gdp';
+
+        function setBloodTestType(type) {
+            currentTestType = type;
+            const btnGdp = document.getElementById('btn-test-gdp');
+            const btnGds = document.getElementById('btn-test-gds');
+
+            if (type === 'gdp') {
+                btnGdp.className = 'py-3 px-4 rounded-xl border-2 border-hospital-600 bg-hospital-50 text-hospital-900 font-bold text-sm text-center transition';
+                btnGds.className = 'py-3 px-4 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-bold text-sm text-center hover:border-hospital-400 transition';
+            } else {
+                btnGds.className = 'py-3 px-4 rounded-xl border-2 border-hospital-600 bg-hospital-50 text-hospital-900 font-bold text-sm text-center transition';
+                btnGdp.className = 'py-3 px-4 rounded-xl border-2 border-slate-200 bg-white text-slate-700 font-bold text-sm text-center hover:border-hospital-400 transition';
+            }
+
+            // Hitung ulang otomatis jika input sudah terisi
+            if (document.getElementById('glucose-input').value) {
+                calculateGlucose();
+            }
+        }
+
+        function calculateGlucose() {
+            const val = parseFloat(document.getElementById('glucose-input').value);
+            const resultDiv = document.getElementById('glucose-result');
+            resultDiv.classList.remove('hidden');
+
+            if (isNaN(val) || val < 20 || val > 900) {
+                resultDiv.className = 'rounded-2xl p-5 border-2 border-slate-300 bg-slate-100 text-slate-800';
+                resultDiv.innerHTML = `<p class="font-bold text-sm">Mohon masukkan angka kadar gula darah yang valid (antara 20 - 900 mg/dL).</p>`;
+                return;
+            }
+
+            let category = '';
+            let colorClasses = '';
+            let advice = '';
+
+            if (val < 70) {
+                category = 'HIPOGLIKEMIA (Gula Darah Terlalu Rendah)';
+                colorClasses = 'border-amber-500 bg-amber-50 text-amber-950';
+                advice = 'Waspada gula darah terlalu rendah (< 70 mg/dL)! Jika Anda memiliki riwayat diabetes dan merasa gemetar/keringat dingin, segera lakukan <strong>Aturan 15-15</strong> (minum 1 sdm gula dilarutkan dalam air) dan konsultasikan ke dokter.';
+            } else if (currentTestType === 'gdp') {
+                // Kriteria PERKENI untuk Gula Darah Puasa (GDP)
+                if (val <= 99) {
+                    category = 'NORMAL (Gula Darah Puasa)';
+                    colorClasses = 'border-emerald-500 bg-emerald-50 text-emerald-950';
+                    advice = 'Kadar gula darah puasa Anda berada dalam batas normal (70 - 99 mg/dL). Pertahankan pola makan sehat Piring Model T dan olahraga rutin!';
+                } else if (val >= 100 && val <= 125) {
+                    category = 'PREDIABETES (Waspada)';
+                    colorClasses = 'border-amber-500 bg-amber-50 text-amber-950';
+                    advice = 'Angka GDP 100 - 125 mg/dL masuk kategori <strong>Prediabetes</strong>. Ini adalah "lampu kuning" peringatan! Anda masih bisa mencegahnya menjadi diabetes dengan menurunkan berat badan 5-7%, kurangi manis, dan olahraga 150 menit/minggu.';
+                } else {
+                    category = 'CURIGA DIABETES (Tinggi)';
+                    colorClasses = 'border-red-500 bg-red-50 text-red-950';
+                    advice = 'Angka GDP ≥ 126 mg/dL melewati batas normal. Segera konsultasikan ke <strong>Dokter / Poliklinik Penyakit Dalam</strong> untuk pemeriksaan konfirmasi (seperti tes HbA1c) dan penanganan yang tepat.';
+                }
+            } else {
+                // Kriteria PERKENI untuk Gula Darah Sewaktu (GDS)
+                if (val < 140) {
+                    category = 'NORMAL (Gula Darah Sewaktu)';
+                    colorClasses = 'border-emerald-500 bg-emerald-50 text-emerald-950';
+                    advice = 'Kadar gula darah sewaktu Anda dalam batas normal (< 140 mg/dL). Tetap jaga gaya hidup aktif dan batasi minuman manis kemasan.';
+                } else if (val >= 140 && val <= 199) {
+                    category = 'PREDIABETES / PERLU PEMANTAUAN';
+                    colorClasses = 'border-amber-500 bg-amber-50 text-amber-950';
+                    advice = 'Angka GDS 140 - 199 mg/dL perlu diwaspadai (terutama jika belum lama makan atau memiliki gejala 3P). Disarankan melakukan pemeriksaan <strong>Gula Darah Puasa (GDP)</strong> di fasilitas kesehatan.';
+                } else {
+                    category = 'CURIGA DIABETES (Tinggi)';
+                    colorClasses = 'border-red-500 bg-red-50 text-red-950';
+                    advice = 'Angka GDS ≥ 200 mg/dL (terutama bila disertai gejala sering BAK, sering haus, dan BB turun) mengarah pada <strong>Diabetes Melitus</strong>. Segera periksakan diri ke dokter!';
+                }
+            }
+
+            resultDiv.className = `rounded-2xl p-5 border-2 ${colorClasses}`;
+            resultDiv.innerHTML = `
+                <div class="text-xs font-extrabold uppercase tracking-wider opacity-80 mb-1">Hasil: ${val} mg/dL (${currentTestType.toUpperCase()})</div>
+                <div class="font-heading font-extrabold text-lg sm:text-xl mb-2">${category}</div>
+                <p class="text-sm leading-relaxed">${advice}</p>
+            `;
+        }
+
+        // 5. SKRINING FAKTOR RISIKO MANDIRI
+        function calculateRisk() {
+            const checkboxes = document.querySelectorAll('#risk-checklist input[type="checkbox"]:checked');
+            let score = 0;
+            checkboxes.forEach(cb => score += parseInt(cb.value));
+
+            const badge = document.getElementById('risk-badge');
+            const advice = document.getElementById('risk-advice');
+            const box = document.getElementById('risk-result-box');
+
+            if (score <= 2) {
+                box.className = 'mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-200 text-emerald-900';
+                badge.textContent = 'Risiko Rendah';
+                advice.textContent = 'Pertahankan gaya hidup sehat! Lakukan pemeriksaan gula darah rutin minimal 1 tahun sekali.';
+            } else if (score <= 5) {
+                box.className = 'mt-6 p-5 rounded-2xl bg-amber-50 border border-amber-200';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-extrabold bg-amber-200 text-amber-900';
+                badge.textContent = 'Risiko Sedang';
+                advice.textContent = 'Anda memiliki beberapa faktor risiko diabetes. Mulailah atur porsi makan Piring Model T, rutin jalan cepat 30 menit/hari, dan cek gula darah puasa.';
+            } else {
+                box.className = 'mt-6 p-5 rounded-2xl bg-red-50 border border-red-200';
+                badge.className = 'px-3 py-1 rounded-full text-xs font-extrabold bg-red-200 text-red-900';
+                badge.textContent = 'Risiko Tinggi';
+                advice.textContent = 'Anda memiliki risiko tinggi terkena Diabetes Tipe 2. Sangat disarankan segera melakukan pemeriksaan Gula Darah Puasa (GDP) & HbA1c di rumah sakit/puskesmas terdekat.';
+            }
+        }
+
+        // 6. PIRING MAKAN MODEL T INTERAKTIF
+        const plateData = {
+            sayur: {
+                bg: 'bg-emerald-50 border-emerald-200',
+                badgeBg: 'bg-emerald-600 text-white',
+                title: '1/2 Piring: Sayuran Non-Tepung (Tinggi Serat)',
+                desc: 'Isi setengah bagian piring Anda dengan aneka sayuran rendah kalori dan kaya serat. Serat memperlambat penyerapan gula ke dalam darah sehingga gula darah tidak melonjak tajam setelah makan.',
+                examples: [
+                    'Bayam, kangkung, sawi hijau, pakcoy',
+                    'Brokoli, kembang kol, buncis, kacang panjang',
+                    'Timun, tomat, selada, terong, labu siam, gambas (oyong)'
+                ],
+                tip: 'Utamakan sayur bening, tumis sedikit minyak, lalapan segar, atau pecel dengan bumbu kacang secukupnya.'
+            },
+            karbo: {
+                bg: 'bg-amber-50 border-amber-200',
+                badgeBg: 'bg-amber-500 text-slate-950',
+                title: '1/4 Piring: Karbohidrat Kompleks (Sumber Tenaga)',
+                desc: 'Penderita diabetes TETAP BOLEH makan nasi, namun porsinya dibatasi maksimal 1/4 piring (sekitar 1 kepal tangan atau ± 100 gram) dan pilih karbohidrat berserat tinggi.',
+                examples: [
+                    'Nasi merah, nasi hitam, atau nasi putih (porsi terukur)',
+                    'Kentang rebus/kukus (bukan digoreng)',
+                    'Jagung rebus, singkong rebus, ubi jalar rebus',
+                    'Roti gandum utuh atau oatmeal'
+                ],
+                tip: 'Hindari menggabungkan dua karbohidrat sekaligus dalam satu piring (misal: makan nasi dicampur mie goreng atau perkedel kentang).'
+            },
+            protein: {
+                bg: 'bg-blue-50 border-blue-200',
+                badgeBg: 'bg-blue-600 text-white',
+                title: '1/4 Piring: Protein Sehat (Nabati & Hewani)',
+                desc: 'Protein membantu memperbaiki jaringan tubuh dan membuat Anda kenyang lebih lama tanpa menaikkan gula darah secara langsung.',
+                examples: [
+                    'Protein Nabati: Tempe, tahu, kacang-kacangan (kukus/bacem/pepes)',
+                    'Ikan segar: Ikan kembung, tongkol, lele, nila, bandeng (pepes/bakar/kuah)',
+                    'Dada ayam tanpa kulit, putih telur atau telur rebus utuh'
+                ],
+                tip: 'Pilih cara masak dikukus, direbus, dipanggang, dipepes, atau ditumis. Batasi lauk yang digoreng tepung (crispy) dan daging berlemak/jeroan.'
+            }
+        };
+
+        function selectPlatePart(part) {
+            const data = plateData[part];
+            const card = document.getElementById('plate-detail-card');
+            card.className = `rounded-3xl p-6 sm:p-8 border-2 transition-all ${data.bg}`;
+            card.innerHTML = `
+                <span class="inline-block px-3.5 py-1 rounded-full text-xs font-extrabold ${data.badgeBg} mb-3">Panduan Porsi</span>
+                <h3 class="font-heading font-extrabold text-xl sm:text-2xl text-slate-900 mb-2">${data.title}</h3>
+                <p class="text-slate-700 leading-relaxed mb-4">${data.desc}</p>
+                <div class="bg-white/90 rounded-2xl p-4 mb-4">
+                    <h4 class="font-bold text-slate-900 text-sm mb-2">Contoh Makanan Lokal Indonesia:</h4>
+                    <ul class="space-y-1.5 text-sm text-slate-700">
+                        ${data.examples.map(ex => `<li class="flex items-start gap-2"><span class="font-bold text-hospital-700">•</span><span>${ex}</span></li>`).join('')}
+                    </ul>
+                </div>
+                <p class="text-xs sm:text-sm font-semibold text-slate-800 bg-white/70 p-3 rounded-xl">
+                    💡 <strong>Tips Sehat:</strong> ${data.tip}
+                </p>
+            `;
+
+            // Update tombol highlight
+            const btnStyles = {
+                sayur: ['bg-emerald-600 text-white shadow', 'bg-emerald-100 text-emerald-900 hover:bg-emerald-200'],
+                karbo: ['bg-amber-500 text-slate-950 shadow', 'bg-amber-100 text-amber-900 hover:bg-amber-200'],
+                protein: ['bg-blue-600 text-white shadow', 'bg-blue-100 text-blue-900 hover:bg-blue-200']
+            };
+
+            ['sayur', 'karbo', 'protein'].forEach(p => {
+                const btn = document.getElementById(`btn-plate-${p}`);
+                btn.className = `px-4 py-2 rounded-xl text-sm font-bold transition ${p === part ? btnStyles[p][0] : btnStyles[p][1]}`;
+            });
+        }
+        selectPlatePart('sayur');
+
+        // 7. TAB 5 PILAR PENGELOLAAN DIABETES
+        const pillarsData = [
+            {
+                title: 'Pilar 1: Edukasi (Pengetahuan Pasien & Keluarga)',
+                subtitle: 'Pemahaman yang benar adalah obat pertama bagi penyandang diabetes.',
+                points: [
+                    'Memahami perjalanan penyakit diabetes dan bahwa diabetes dapat dikendalikan dengan baik.',
+                    'Keterlibatan keluarga sangat penting dalam mendukung pola makan di rumah dan mengingatkan jadwal minum obat.',
+                    'Mengenali cara merawat kaki diabetesi setiap hari: periksa telapak kaki, gunakan alas kaki yang empuk, dan jangan berjalan bertelanjang kaki.'
+                ],
+                highlight: 'Pasien yang teredukasi dengan baik terbukti memiliki kadar gula darah lebih stabil dan risiko komplikasi jauh lebih rendah.'
+            },
+            {
+                title: 'Pilar 2: Terapi Nutrisi Medis (Pengaturan Pola Makan)',
+                subtitle: 'Bukan diet menyiksa, melainkan mengatur jadwal, jumlah, dan jenis makanan.',
+                points: [
+                    'Terapkan Piring Model T (1/2 sayur, 1/4 karbohidrat kompleks, 1/4 protein).',
+                    'Hindari gula murni seperti teh manis, sirup, minuman bersoda, kental manis, dan kue-kue manis.',
+                    'Batasi konsumsi garam (maksimal 1 sendok teh/hari) untuk menjaga tekanan darah dan melindungi ginjal.',
+                    'Konsultasikan kebutuhan kalori spesifik Anda ke Poli Gizi Rumah Sakit.'
+                ],
+                highlight: 'Ganti camilan gorengan atau kue manis dengan potongan buah segar berserat seperti pepaya, apel, jambu biji, atau pir.'
+            },
+            {
+                title: 'Pilar 3: Latihan Jasmani (Olahraga Teratur)',
+                subtitle: 'Olahraga membuat otot menyerap gula darah lebih efektif dan meningkatkan kerja insulin.',
+                points: [
+                    'Target ideal: 150 menit per minggu (contoh: 30 menit per hari, 5 kali seminggu).',
+                    'Jangan biarkan jeda tanpa olahraga lebih dari 2 hari berturut-turut.',
+                    'Pilih olahraga aerobik intensitas sedang: jalan cepat, bersepeda santai, berenang, atau senam diabetes.',
+                    'Selalu gunakan sepatu olahraga yang nyaman dan kaus kaki katun untuk melindungi kaki.'
+                ],
+                highlight: 'Periksa gula darah sebelum olahraga. Jangan berolahraga jika gula darah < 100 mg/dL (makan snack dulu) atau > 250 mg/dL.'
+            },
+            {
+                title: 'Pilar 4: Terapi Farmakologis (Obat Minum & Suntik Insulin)',
+                subtitle: 'Digunakan bersama pengaturan makan dan olahraga jika target gula darah belum tercapai.',
+                points: [
+                    'Minum obat sesuai dosis dan waktu yang ditentukan dokter (ada obat yang diminum sebelum makan, saat suapan pertama, atau sesudah makan).',
+                    'Insulin BUKAN tanda penyakit sudah parah, melainkan hormon pengganti yang sangat efektif melindungi organ tubuh.',
+                    'Jangan mengubah dosis atau menghentikan obat sendiri meskipun gula darah sudah terasa normal.'
+                ],
+                highlight: 'Simpan stok insulin yang belum dipakai di kulkas (bukan freezer). Insulin yang sedang dipakai dapat disimpan di suhu ruang sejuk maksimal 28 hari.'
+            },
+            {
+                title: 'Pilar 5: Pemantauan Gula Darah Mandiri (PGDM)',
+                subtitle: 'Mengetahui angka gula darah membantu dokter dan pasien menyesuaikan terapi.',
+                points: [
+                    'Catat hasil pemeriksaan gula darah harian/mingguan dalam buku catatan kontrol (tanggal, jam, sebelum/sesudah makan).',
+                    'Target umum gula darah terkendali (PERKENI): Gula Darah Puasa 80–130 mg/dL, Gula Darah 2 jam setelah makan < 180 mg/dL, dan HbA1c < 7%.',
+                    'Bawa buku catatan gula darah setiap kali kontrol ke rumah sakit.'
+                ],
+                highlight: 'Pemeriksaan HbA1c setiap 3–6 bulan sekali penting untuk melihat rata-rata kendali gula darah Anda selama 3 bulan terakhir.'
+            }
+        ];
+
+        function selectPillar(index) {
+            for (let i = 0; i < 5; i++) {
+                const tab = document.getElementById(`pillar-tab-${i}`);
+                if (i === index) {
+                    tab.classList.add('tab-active');
+                    tab.classList.remove('bg-white', 'text-slate-700', 'border-slate-200');
+                } else {
+                    tab.classList.remove('tab-active');
+                    tab.classList.add('bg-white', 'text-slate-700', 'border-slate-200');
+                }
+            }
+
+            const p = pillarsData[index];
+            const container = document.getElementById('pillar-content');
+            container.innerHTML = `
+                <div class="space-y-5">
+                    <div>
+                        <h3 class="font-heading font-extrabold text-2xl sm:text-3xl text-hospital-900">${p.title}</h3>
+                        <p class="text-slate-600 text-base sm:text-lg mt-1">${p.subtitle}</p>
+                    </div>
+                    <ul class="space-y-3">
+                        ${p.points.map(pt => `
+                            <li class="flex items-start gap-3 bg-slate-50 p-4 rounded-2xl border border-slate-100">
+                                <span class="w-6 h-6 rounded-full bg-hospital-600 text-white flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                                <span class="text-slate-800 leading-relaxed">${pt}</span>
+                            </li>
+                        `).join('')}
+                    </ul>
+                    <div class="bg-hospital-50 border-l-4 border-hospital-600 p-4 rounded-r-2xl text-hospital-950 font-medium text-sm sm:text-base">
+                        📌 <strong>Catatan Penting:</strong> ${p.highlight}
+                    </div>
+                </div>
+            `;
+        }
+        selectPillar(0);
+
+        // 8. KARTU INTERAKTIF MITOS VS FAKTA
+        const mythsData = [
+            {
+                myth: '“Diabetes hanya disebabkan oleh terlalu banyak makan makanan/minuman manis.”',
+                fact: 'TIDAK SEPENUHNYA BENAR. Gula bukan satu-satunya penyebab. Diabetes Tipe 2 dipicu gabungan faktor genetik/keturunan, kelebihan berat badan (obesitas), kurang gerak, serta pola makan tinggi kalori secara keseluruhan (termasuk gorengan dan karbohidrat berlebih).'
+            },
+            {
+                myth: '“Suntik insulin bikin ketergantungan dan merusak ginjal.”',
+                fact: 'MITOS BESAR! Insulin adalah hormon alami yang dibutuhkan tubuh. Justru gula darah tinggi yang tidak terkendali itulah yang merusak ginjal. Penggunaan insulin yang tepat melindungi ginjal, mata, dan jantung dari kerusakan.'
+            },
+            {
+                myth: '“Penderita diabetes tidak boleh makan nasi sama sekali.”',
+                fact: 'TIDAK BENAR. Penderita diabetes tetap membutuhkan karbohidrat sebagai sumber energi. Nasi tetap boleh dikonsumsi sesuai takaran porsi (1/4 piring pada Piring Model T) dan diimbangi banyak sayuran berserat.'
+            },
+            {
+                myth: '“Jika gula darah sudah normal setelah minum obat, obat boleh langsung dihentikan.”',
+                fact: 'KELIRU. Gula darah normal menunjukkan obat sedang bekerja dengan baik mengendalikan gula Anda. Menghentikan obat tanpa konsultasi dokter akan membuat gula darah kembali melonjak tinggi.'
+            }
+        ];
+
+        function renderMyths() {
+            const container = document.getElementById('myths-container');
+            container.innerHTML = mythsData.map((item, idx) => `
+                <div class="bg-white rounded-3xl border-2 border-slate-200 overflow-hidden shadow-sm hover:border-purple-400 transition">
+                    <div class="p-6">
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full bg-rose-100 text-rose-800 font-extrabold text-xs">MITOS #${idx + 1}</span>
+                            <button onclick="toggleMyth(${idx})" id="myth-btn-${idx}" class="text-sm font-bold text-purple-700 hover:text-purple-900 flex items-center gap-1 bg-purple-50 px-3 py-1.5 rounded-xl transition">
+                                <span>Lihat Fakta Medis</span>
+                                <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                        <p class="font-heading font-bold text-lg text-slate-900 leading-snug">${item.myth}</p>
+                    </div>
+                    <div id="myth-fact-${idx}" class="hidden bg-emerald-50 border-t-2 border-emerald-200 p-6">
+                        <span class="inline-block px-3 py-1 rounded-full bg-emerald-600 text-white font-extrabold text-xs mb-2">FAKTA MEDIS</span>
+                        <p class="text-slate-800 text-sm sm:text-base leading-relaxed">${item.fact}</p>
+                    </div>
+                </div>
+            `).join('');
+            lucide.createIcons();
+        }
+
+        function toggleMyth(idx) {
+            const factDiv = document.getElementById(`myth-fact-${idx}`);
+            const btn = document.getElementById(`myth-btn-${idx}`);
+            const isHidden = factDiv.classList.contains('hidden');
+
+            if (isHidden) {
+                factDiv.classList.remove('hidden');
+                btn.innerHTML = `<span>Tutup Fakta</span><i data-lucide="chevron-up" class="w-4 h-4"></i>`;
+            } else {
+                factDiv.classList.add('hidden');
+                btn.innerHTML = `<span>Lihat Fakta Medis</span><i data-lucide="chevron-down" class="w-4 h-4"></i>`;
+            }
+            lucide.createIcons();
+        }
+        renderMyths();
+    </script>
+<div id="done"><div class="bg-white rounded-3xl p-8 max-w-md text-center"><div class="text-5xl">🎉</div><h2 class="font-heading font-extrabold text-2xl mt-2">Modul selesai!</h2><p class="text-slate-600 mt-2">Anda sudah menyelesaikan 7 bab. Bawa pertanyaan Anda ke dokter atau Poli Gizi saat kontrol.</p><button data-go="0" class="cta mt-5" style="--k:hsl(152 70% 32%)">Kembali ke peta modul</button></div></div>
+<script>
+(function(){
+const CH=[{id:'cover',n:'Peta',h:190,m:0},{id:'pengertian',n:'Kenali Diabetes',h:215,i:'book-open',m:2},{id:'gejala',n:'Gejala 3P',h:30,i:'activity',m:2},{id:'cek-gula',n:'Cek Gula Darah',h:188,i:'gauge',m:3},{id:'piring-t',n:'Piring Model T',h:152,i:'utensils',m:3},{id:'lima-pilar',n:'5 Pilar',h:243,i:'layers',m:3},{id:'mitos-fakta',n:'Mitos vs Fakta',h:285,i:'help-circle',m:2},{id:'tanda-bahaya',n:'Tanda Bahaya',h:355,i:'siren',m:2}];
+const col=(i,l=40)=>`hsl(${CH[i].h} 75% ${l}%)`;
+const $=s=>document.querySelector(s),el=i=>document.getElementById(CH[i].id);
+const util=$('.sticky');
+util.insertAdjacentHTML('afterend','<div id="stepper"><div class="row" role="tablist"></div><div id="prog"></div></div>');
+document.body.insertAdjacentHTML('beforeend','<div id="bar"><div class="in"></div></div><button id="fab" data-go="3"><i data-lucide="gauge" class="w-5 h-5"></i>Cek Gula</button>');
+$('#map').innerHTML=CH.slice(1).map((c,k)=>`<button data-go="${k+1}" class="tile" style="--t:${c.h}"><i data-lucide="${c.i}" class="w-6 h-6"></i><b>${k+1}. ${c.n}</b><small>${k+1==3?'Alat interaktif · ':''}±${c.m} menit</small></button>`).join('');
+const seen=new Set();let cur=-1;
+function go(i){
+ if(i===cur)return;cur=i;seen.add(i);
+ document.body.style.setProperty('--h',CH[i].h);document.body.classList.toggle('is-cover',i===0);
+ el(0).hidden=i!==0;$('main').hidden=i===0;
+ for(let k=1;k<8;k++)el(k).hidden=k!==i;
+ $('footer').hidden=!(i===0||i===7);
+ $('#stepper .row').innerHTML=CH.map((c,k)=>`<button data-go="${k}" role="tab" aria-selected="${k===i}" class="step ${k===i?'on':''} ${seen.has(k)?'seen':''}" style="--sc:${col(k)};--sl:${col(k,92)}"><span class="dot">${k===0?'<i data-lucide="map" class="w-4 h-4"></i>':k}</span><span class="lbl">${c.n}</span></button>`).join('');
+ const p=$('#prog');p.style.width=(i/7*100)+'%';p.style.background=col(i);
+ const bar=$('#bar');bar.hidden=i===0;
+ const pv=CH[i-1],nx=CH[i+1];
+ bar.firstChild.innerHTML=`<button data-go="${i-1}" class="nb" style="--k:${col(Math.max(i-1,0))}"><i data-lucide="arrow-left" class="w-5 h-5"></i><span class="hidden sm:inline">${i===1?'Peta modul':pv?pv.n:''}</span></button>`+(nx?`<button data-go="${i+1}" class="nb fill" style="--k:${col(i+1)}"><span>Lanjut: ${nx.n}</span><i data-lucide="arrow-right" class="w-5 h-5"></i></button>`:`<button id="fin" class="nb fill" style="--k:hsl(152 70% 30%)"><i data-lucide="check-circle" class="w-5 h-5"></i><span>Selesai modul</span></button>`);
+ $('#fab').hidden=(i===0||i===3);
+ history.replaceState(null,'',i?'#'+CH[i].id:location.pathname);
+ window.scrollTo({top:0});lucide.createIcons();
+}
+document.addEventListener('click',e=>{
+ const g=e.target.closest('[data-go]');if(g){go(+g.dataset.go);return}
+ if(e.target.closest('#fin')){$('#done').classList.add('on');return}
+ const a=e.target.closest('a[href^="#"]');
+ if(a){const k=CH.findIndex(c=>'#'+c.id===a.getAttribute('href'));if(k>-1){e.preventDefault();go(k)}else if(a.getAttribute('href')==='#'){e.preventDefault();go(0)}}
+});
+document.addEventListener('click',e=>{if(e.target.closest('[data-go="0"]'))$('#done').classList.remove('on')});
+document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA/.test(e.target.tagName))return;if(e.key==='ArrowRight'&&cur<7)go(cur+1);if(e.key==='ArrowLeft'&&cur>0)go(cur-1)});
+// gauge + LCD pada cek gula darah
+const og=window.calculateGlucose;
+window.calculateGlucose=function(){
+ og();const gi=$('#glucose-input'),r=$('#glucose-result'),v=parseFloat(gi.value);
+ r.querySelectorAll('.gauge,.tobahaya').forEach(n=>n.remove());
+ if(isNaN(v)||v<20||v>900)return;
+ const T=currentTestType==='gdp'?[70,100,126]:[70,140,200],pc=x=>Math.min(100,Math.max(0,(x-40)/260*100));
+ const c=['#f59e0b','#10b981','#facc15','#ef4444'],s=[0,...T.map(pc),100];
+ const grad=c.map((k,j)=>`${k} ${s[j]}% ${s[j+1]}%`).join(',');
+ r.insertAdjacentHTML('beforeend',`<div class="gauge"><div class="tr" style="background:linear-gradient(90deg,${grad})"><i class="mk" style="left:${pc(v)}%"></i></div><div class="lb">${['40',...T,'300+'].map(x=>`<span>${x}</span>`).join('')}</div></div>`);
+ if(v<70||v>=250)r.insertAdjacentHTML('beforeend',`<button data-go="7" class="cta tobahaya mt-4 w-full justify-center" style="--k:hsl(355 75% 42%)"><i data-lucide="siren" class="w-5 h-5"></i>Lihat langkah darurat</button>`);
+ lucide.createIcons();
+};
+$('#glucose-input').addEventListener('input',e=>{const v=parseFloat(e.target.value);if(v>=20&&v<=900)window.calculateGlucose()});
+// LCD sampul
+const L=$('#lcd-num'),vals=[96,112,138,104,171,99];let q=0;
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{L.textContent=vals[++q%vals.length]},1800);
+const k=CH.findIndex(c=>'#'+c.id===location.hash);go(k>0?k:0);
+})();
+</script>
+</body>
+</html>
